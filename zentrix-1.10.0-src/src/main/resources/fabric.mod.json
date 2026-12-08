@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "zentrix",
+  "version": "1.10.0",
+  "name": "SmoothFrames",
+  "description": "alikXgryy",
+  "authors": ["SmoothFrames"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.zentrix.ZentrixClient"]
+  },
+  "mixins": [
+    "zentrix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

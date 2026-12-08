@@ -1,0 +1,41 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.zentrix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "ChatScreenMixin",
+    "ClientPlayerEntityMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "EntityMixin",
+    "EntityRendererMixin",
+    "FogRendererMixin",
+    "GameRendererMixin",
+    "GlyphAtlasTextureMixin",
+    "HeartTypeMixin",
+    "HeldItemRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "ItemEntityRendererMixin",
+    "KeyboardInputMixin",
+    "LightmapTextureManagerMixin",
+    "LivingEntityMixin",
+    "LivingEntityRendererMixin",
+    "MinecraftClientMixin",
+    "ParticleManagerMixin",
+    "PressableWidgetMixin",
+    "RenderPipelinesAccessor",
+    "ScreenMixin",
+    "SkyRenderingMixin",
+    "SliderWidgetMixin",
+    "StatusEffectFogModifierMixin",
+    "TextFieldWidgetMixin",
+    "WeatherRenderingMixin",
+    "WorldMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

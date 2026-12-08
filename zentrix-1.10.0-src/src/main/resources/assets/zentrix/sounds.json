@@ -1,0 +1,77 @@
+{
+  "hit_skeet": {
+    "sounds": [
+      "zentrix:hit_skeet"
+    ]
+  },
+  "hit_neverlose": {
+    "sounds": [
+      "zentrix:hit_neverlose"
+    ]
+  },
+  "hit_fatality": {
+    "sounds": [
+      "zentrix:hit_fatality"
+    ]
+  },
+  "hit_osu": {
+    "sounds": [
+      "zentrix:hit_osu"
+    ]
+  },
+  "hit_bubble": {
+    "sounds": [
+      "zentrix:hit_bubble"
+    ]
+  },
+  "hit_crystal": {
+    "sounds": [
+      "zentrix:hit_crystal"
+    ]
+  },
+  "hit_rust": {
+    "sounds": [
+      "zentrix:hit_rust"
+    ]
+  },
+  "hit_laser": {
+    "sounds": [
+      "zentrix:hit_laser"
+    ]
+  },
+  "hit_bell": {
+    "sounds": [
+      "zentrix:hit_bell"
+    ]
+  },
+  "hit_click": {
+    "sounds": [
+      "zentrix:hit_click"
+    ]
+  },
+  "kill_confirm": {
+    "sounds": [
+      "zentrix:kill_confirm"
+    ]
+  },
+  "ui_click": {
+    "sounds": [
+      "zentrix:ui_click"
+    ]
+  },
+  "ui_enable": {
+    "sounds": [
+      "zentrix:ui_enable"
+    ]
+  },
+  "ui_disable": {
+    "sounds": [
+      "zentrix:ui_disable"
+    ]
+  },
+  "ui_notify": {
+    "sounds": [
+      "zentrix:ui_notify"
+    ]
+  }
+}
